@@ -1,2 +1,1 @@
-# niyamRAG
-Cited RAG system for RBI KYC regulations: hybrid search, reranking, and a built-in evaluation suite to measure answer quality. Runs locally with free LLMs.
+niyamRAG answers questions about RBI KYC regulations, with every answer cited back to the source document. It combines hybrid retrieval (keyword + vector search via FAISS) with reranking, and includes an evaluation framework that compares multiple pipeline configurations on retrieval and answer quality. It's designed to run on a laptop with free, open LLMs, with no paid GPU or API required. SEBI documents are planned next.
